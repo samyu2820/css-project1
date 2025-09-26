@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    cursor: default;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+h1{
+    display: inline;
+    margin-left: 10px;
+}
+li{
+    display: inline;
+    margin-right: 10px;
+    color: gray;
+}
+li:hover{
+    color: white;
+    cursor: pointer;
+}
+ul{
+    display: inline;
+    margin-left: 70%;
+}
+input{
+    width: 60%;
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 20%;
+    cursor: text;
+}
+.box1{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width:220px;;
+    font-size: 14px;
+    margin-right: 20px;
+    margin-top: 40px;
+
+}
+.box1:hover{
+    background-color: lightgray;
+}
+#Products{
+    text-align: center;
+
+}
+#About{
+    text-align: center;
+}
+#two{
+    background-color: black;
+    height:150px;
+    margin-top: 40px;
+    color: white;
+}
+#Sam{
+    margin-top:40px;
+    color: gray;
+}
+#Sam:hover{
+    color: white;
+    cursor:auto;
+}
+a{
+    color: gray;
+}
+a:hover{
+    color: white;
+}
